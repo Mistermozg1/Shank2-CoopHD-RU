@@ -1,0 +1,4 @@
+# release packs are attached to GitHub Releases, never committed
+packs/*.zip
+*.zip
+src/Iced.dll
